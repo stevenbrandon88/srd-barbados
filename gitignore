@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Generated outputs (reproducible from model — don't commit)
+outputs_bond_cashflows.csv
+outputs_swf_projections.csv
+outputs_monte_carlo_summary.csv
+outputs_benchmarks.csv
+outputs_hydrogen_*.csv
+srd_barbados_analysis.png
+
+# Excel temp files
+~$*.xlsx
+*.xlsb
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter (if used for exploratory analysis)
+.ipynb_checkpoints/
+*.ipynb
+
+# Raw data — not committed (licensing restrictions)
+# See README for access instructions per source
+data/raw/
+data/processed/
+
+# Config overrides with local paths or sensitive values
+*.local.yaml
